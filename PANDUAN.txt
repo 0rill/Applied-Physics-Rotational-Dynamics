@@ -1,0 +1,11 @@
+PAPER DINAMIKA ROTASI - REVISI BERDASARKAN DATA SIMULASI
+Ari Sholehuddin (2042261093), Mohammad Razvan (2042261123)
+Dosen pengampu: Ahmad Radhy, S.Si., M.Si.
+
+OVERLEAF: New Project > Upload Project, pilih ZIP ini, compiler pdfLaTeX, main document main.tex, Recompile.
+figures/ berisi 14 PDF GNUplot asli yang dikirim pengguna dan 4 tangkapan layar Wokwi asli (dikonversi ke PNG tanpa mengubah isi). Legenda pada dua grafik kecepatan asli sedikit menutupi kurva; data CSV tetap lengkap.
+data/ berisi CSV Python, CSV Wokwi yang sudah dibersihkan, hasil validasi terbaru, serta skrip validasi dan GNUplot.
+Untuk menghitung ulang: buka terminal di folder data/ dan jalankan python validasi.py.
+Untuk membuat ulang grafik dengan GNUplot: buat folder grafik/ di data/, lalu jalankan gnuplot plots.gp. Jika menginginkan legenda tidak menutupi kurva, gunakan set key bottom right untuk grafik kecepatan, atau set key outside top center horizontal, sebelum perintah plot terkait pada skrip. Grafik asli di figures/ dipertahankan sebagai bukti hasil eksekusi pengguna.
+reproducibility/ berisi model Python dan proyek Arduino yang digunakan untuk menghasilkan data lengkap.
+Validasi numerik bukan pengujian motor fisik. Referensi awal dipertahankan; klaim kebaruan literatur memerlukan kajian lanjutan.
