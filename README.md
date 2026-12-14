@@ -4,13 +4,12 @@ Analisis dinamika rotasi nonlinear dan estimasi torsi gangguan pada motor pengad
 
 ## Isi repository
 
-- `Paper_Dinamika_Rotasi_Rapi.pdf`: paper IEEE final.
-- `Paper_Dinamika_Rotasi_Rapi_Overleaf.zip`: proyek Overleaf siap diunggah.
+- [`Paper Dinamika Rotasi/Paper_Dinamika_Rotasi_Rapi.pdf`](Paper%20Dinamika%20Rotasi/Paper_Dinamika_Rotasi_Rapi.pdf): paper IEEE final.
+- [`Paper Dinamika Rotasi/Paper_Dinamika_Rotasi_Rapi_Overleaf.zip`](Paper%20Dinamika%20Rotasi/Paper_Dinamika_Rotasi_Rapi_Overleaf.zip): proyek Overleaf siap diunggah.
 - `main.tex`: naskah LaTeX.
 - `Simulasi Grafik/`: 14 grafik GNUplot PDF dan 4 tangkapan layar Wokwi.
 - `data/`: CSV Python dan Wokwi, parameter sweep, hasil validasi, skrip validasi dan GNUplot.
 - `reproducibility/`: model Python, sketch Arduino, diagram Wokwi dan library LCD.
-- `Paper Dinamika Rotasi/`: salinan proyek LaTeX beserta berkas pendukung.
 
 ## Reproduksi simulasi
 
@@ -28,7 +27,7 @@ cd data
 python validasi.py
 ```
 
-Untuk GNUplot, dari folder `data/`, buat folder `grafik/` lalu jalankan `gnuplot plots.gp`. Buka Wokwi Arduino Uno dan gunakan `sketch.ino`, `diagram.json` dan `libraries.txt` pada folder `reproducibility/`. Gunakan mode AUTO untuk reproduksi skenario 16 detik. Untuk kompilasi LaTeX, unggah ZIP Overleaf atau buka `main.tex` dengan pdfLaTeX.
+Untuk GNUplot, dari folder `data/`, buat folder `grafik/` lalu jalankan `gnuplot plots.gp`. Buka Wokwi Arduino Uno dan gunakan `sketch.ino`, `diagram.json` dan `libraries.txt` pada folder `reproducibility/`. Gunakan mode AUTO untuk reproduksi skenario 16 detik. Untuk kompilasi LaTeX, unggah ZIP Overleaf dari folder `Paper Dinamika Rotasi/` atau kompilasi `main.tex` dengan pdfLaTeX dari direktori utama repository.
 
 ## Hasil utama
 
