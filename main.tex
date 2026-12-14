@@ -19,8 +19,8 @@
 \setlength{\textfloatsep}{9pt plus 2pt minus 2pt}
 \setlength{\floatsep}{8pt plus 2pt minus 2pt}
 \setlength{\dbltextfloatsep}{9pt plus 2pt minus 2pt}
-\newcommand{\plotfig}[2]{\begin{figure}[H]\centering\includegraphics[width=0.87\columnwidth]{figures/#1_gnuplot.pdf}\caption{#2.}\label{fig:#1}\end{figure}}
-\newcommand{\twoplot}[5]{\begin{figure}[H]\centering\includegraphics[width=0.87\columnwidth]{figures/#1_gnuplot.pdf}\caption{#5: #2.}\label{fig:#1-#3}\end{figure}\begin{figure}[H]\centering\includegraphics[width=0.87\columnwidth]{figures/#3_gnuplot.pdf}\caption{#5: #4.}\label{fig:#3}\end{figure}}
+\newcommand{\plotfig}[2]{\begin{figure}[H]\centering\includegraphics[width=0.87\columnwidth]{Simulasi Grafik/#1_gnuplot.pdf}\caption{#2.}\label{fig:#1}\end{figure}}
+\newcommand{\twoplot}[5]{\begin{figure}[H]\centering\includegraphics[width=0.87\columnwidth]{Simulasi Grafik/#1_gnuplot.pdf}\caption{#5: #2.}\label{fig:#1-#3}\end{figure}\begin{figure}[H]\centering\includegraphics[width=0.87\columnwidth]{Simulasi Grafik/#3_gnuplot.pdf}\caption{#5: #4.}\label{fig:#3}\end{figure}}
 \title{Analisis Dinamika Rotasi Nonlinear dan Estimasi Torsi Gangguan pada Motor Pengaduk Industri Berbasis Encoder Virtual dan Pengendalian Kecepatan Tertanam}
 \author{\IEEEauthorblockN{\begin{tabular}{@{}c@{\hspace{2.0cm}}c@{}}\textbf{Ari Sholehuddin} & \textbf{Mohammad Razvan}\\[1pt]\normalfont\small NRP 2042261093 & \normalfont\small NRP 2042261123\end{tabular}}
 \IEEEauthorblockA{Departemen Teknik Instrumentasi, Institut Teknologi Sepuluh Nopember\\Surabaya, Indonesia\\Dosen pengampu: Ahmad Radhy, S.Si., M.Si.}}
@@ -185,9 +185,9 @@ $N$ (count/rev)&10 ms&20 ms&40 ms&80 ms\\\midrule
 \end{tabular}\end{table}
 Tabel~\ref{tab:sweep} menunjukkan bahwa pada M2 interval 10 ms memberikan RMSE terkecil untuk seluruh resolusi yang diuji. Konfigurasi 2048 count/rev, 10 ms memberikan RMSE 0,832349 rad/s dan RMSE torsi 0,035847 N m. Selisih RMSE kecepatan dari konfigurasi 1024 count/rev, 10 ms hanya 0,000337 rad/s sehingga resolusi terbesar tidak harus dipilih apabila biaya atau kapasitas komputasi menjadi pertimbangan. Rentang RMSE M1 adalah 1,930--2,600 rad/s dan M2 0,832--1,654 rad/s pada grid tersebut. Grafik~\ref{fig:sampling} menunjukkan bahwa interval sampling lebih dominan daripada peningkatan resolusi dalam model ini. Pada 80 ms, pergeseran waktu penerapan perubahan beban dan setpoint merupakan faktor pembaur; oleh karena itu hasil bukan pengukuran pengaruh sampling secara terisolasi. Kelayakan komputasi 10 ms pada Arduino belum diuji; implementasi nominal tetap 20 ms.
 \begin{figure*}[!t]\centering
-\begin{minipage}[t]{0.31\textwidth}\centering\includegraphics[width=\linewidth,height=3.6cm,keepaspectratio]{figures/auto_low.png}\\\footnotesize (a) AUTO, beban rendah\end{minipage}\hfill
-\begin{minipage}[t]{0.31\textwidth}\centering\includegraphics[width=\linewidth,height=3.6cm,keepaspectratio]{figures/manual_zero.png}\\\footnotesize (b) MAN, kondisi awal\end{minipage}\hfill
-\begin{minipage}[t]{0.31\textwidth}\centering\includegraphics[width=\linewidth,height=3.6cm,keepaspectratio]{figures/manual_load.png}\\\footnotesize (c) MAN, kondisi berbeban\end{minipage}
+\begin{minipage}[t]{0.31\textwidth}\centering\includegraphics[width=\linewidth,height=3.6cm,keepaspectratio]{Simulasi Grafik/auto_low.png}\\\footnotesize (a) AUTO, beban rendah\end{minipage}\hfill
+\begin{minipage}[t]{0.31\textwidth}\centering\includegraphics[width=\linewidth,height=3.6cm,keepaspectratio]{Simulasi Grafik/manual_zero.png}\\\footnotesize (b) MAN, kondisi awal\end{minipage}\hfill
+\begin{minipage}[t]{0.31\textwidth}\centering\includegraphics[width=\linewidth,height=3.6cm,keepaspectratio]{Simulasi Grafik/manual_load.png}\\\footnotesize (c) MAN, kondisi berbeban\end{minipage}
 \caption{Tangkapan layar aktual rangkaian dan LCD Wokwi yang diperoleh dalam pengujian.}\label{fig:wokwi_circuit}
 \end{figure*}
 \subsection{Verifikasi numerik lintas implementasi}
@@ -196,7 +196,7 @@ Untuk menilai pengaruh langkah integrasi, simulasi nominal dihitung ulang dengan
 Kode inti C++ yang dijalankan pada komputer dibandingkan dengan data Python pada 801 sampel waktu yang sama. RMSE selisih kecepatan M1 adalah 0,000579 rad/s, dan M2 0,002387 rad/s. Selisih maksimum absolut masing-masing 0,002329 dan 0,012730 rad/s. Perbedaan kecil konsisten dengan perbedaan presisi aritmetika serta kuantisasi; tidak dilakukan isolasi penyebab. Pengujian ini mendukung konsistensi implementasi host, bukan hasil emulasi AVR atau validasi fisik.
 \subsection{Implementasi Arduino Wokwi}
 
-\begin{figure}[H]\centering\includegraphics[width=\columnwidth]{figures/auto_plot.png}\caption{Tangkapan layar Serial Plotter dan LCD Wokwi pada mode AUTO. Kanal torsi pada plot berskala 100 kali; waktu antarmuka bukan waktu model.}\label{fig:wokwi_plot}\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=\columnwidth]{Simulasi Grafik/auto_plot.png}\caption{Tangkapan layar Serial Plotter dan LCD Wokwi pada mode AUTO. Kanal torsi pada plot berskala 100 kali; waktu antarmuka bukan waktu model.}\label{fig:wokwi_plot}\end{figure}
 Gambar~\ref{fig:wokwi_circuit} memperlihatkan implementasi Arduino Uno, LCD, dua potensiometer, saklar, dan LED PWM. Mode AUTO menghasilkan respons sesuai skenario terprogram, sedangkan mode MAN memungkinkan perubahan masukan secara interaktif. Pada kondisi awal MAN, LCD menunjukkan 0 rpm dan 0,000 N m. Setelah potensiometer diatur, LCD menunjukkan 852 rpm dan 0,217 N m. Mode AUTO menghasilkan 859 rpm dan 0,122 N m pada kondisi beban rendah; pada kondisi beban tinggi (Gambar~\ref{fig:wokwi_plot}) LCD menunjukkan 858 rpm dan 0,351 N m. Data ini merupakan pembacaan sesaat yang telah dibulatkan, bukan rata-rata pengujian.
 \begin{table}[H]\caption{Pembacaan LCD aktual pada Wokwi}\label{tab:lcd}\centering\footnotesize
 \begin{tabular}{lrr}\toprule

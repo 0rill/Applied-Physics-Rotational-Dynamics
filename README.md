@@ -7,10 +7,10 @@ Analisis dinamika rotasi nonlinear dan estimasi torsi gangguan pada motor pengad
 - `Paper_Dinamika_Rotasi_Rapi.pdf`: paper IEEE final.
 - `Paper_Dinamika_Rotasi_Rapi_Overleaf.zip`: proyek Overleaf siap diunggah.
 - `main.tex`: naskah LaTeX.
-- `figures/`: 14 grafik GNUplot PDF dan 4 tangkapan layar Wokwi.
+- `Simulasi Grafik/`: 14 grafik GNUplot PDF dan 4 tangkapan layar Wokwi.
 - `data/`: CSV Python dan Wokwi, parameter sweep, hasil validasi, skrip validasi dan GNUplot.
 - `reproducibility/`: model Python, sketch Arduino, diagram Wokwi dan library LCD.
-- `PANDUAN.txt`: petunjuk tambahan.
+- `Paper Dinamika Rotasi/`: salinan proyek LaTeX beserta berkas pendukung.
 
 ## Reproduksi simulasi
 
